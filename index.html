@@ -1,0 +1,434 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeCart - Premium E-Commerce Store</title>
+    <link rel="stylesheet" href="style.css">
+    
+</head>
+<body>
+    <!-- HEADER & NAVIGATION -->
+    <header id="header">
+        <nav>
+            <div class="logo">⚡ LuxeCart</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#categories">Categories</a></li>
+                <li><a href="#discounts">Offers</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-icons">
+                <button class="icon-btn">🔍</button>
+                <button class="icon-btn">❤️</button>
+                <button class="icon-btn" id="cartBtn">
+                    🛒
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Welcome to LuxeCart</h1>
+            <p>Discover Premium Products at Unbeatable Prices with Free Shipping on Every Order</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary">Shop Now</button>
+                <button class="btn btn-secondary">Learn More</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURES SECTION -->
+    <section class="features">
+        <div class="feature-card">
+            <div class="feature-icon">📦</div>
+            <h3>Free Shipping</h3>
+            <p>On orders over $50. Fast and reliable delivery to your doorstep.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">💳</div>
+            <h3>Secure Payment</h3>
+            <p>100% secure transactions with encrypted payment gateway.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">↩️</div>
+            <h3>Easy Returns</h3>
+            <p>30-day return policy with full refund guarantee.</p>
+        </div>
+        <div class="feature-card">
+            <div class="feature-icon">⭐</div>
+            <h3>24/7 Support</h3>
+            <p>Dedicated customer support team always ready to help.</p>
+        </div>
+    </section>
+
+    <!-- CATEGORIES SECTION -->
+    <section class="categories" id="categories">
+        <h2 class="section-title">Browse by Category</h2>
+        <p class="section-subtitle">Explore our wide range of premium products</p>
+        <div class="categories-grid">
+            <div class="category-card">
+                <div class="category-bg">👔</div>
+                <div class="category-overlay">
+                    <div class="category-name">Fashion</div>
+                </div>
+            </div>
+            <div class="category-card">
+                <div class="category-bg">🔌</div>
+                <div class="category-overlay">
+                    <div class="category-name">Electronics</div>
+                </div>
+            </div>
+            <div class="category-card">
+                <div class="category-bg">🏠</div>
+                <div class="category-overlay">
+                    <div class="category-name">Home & Garden</div>
+                </div>
+            </div>
+            <div class="category-card">
+                <div class="category-bg">💄</div>
+                <div class="category-overlay">
+                    <div class="category-name">Beauty</div>
+                </div>
+            </div>
+            <div class="category-card">
+                <div class="category-bg">⚽</div>
+                <div class="category-overlay">
+                    <div class="category-name">Sports</div>
+                </div>
+            </div>
+            <div class="category-card">
+                <div class="category-bg">📚</div>
+                <div class="category-overlay">
+                    <div class="category-name">Books</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section class="products" id="products">
+        <h2 class="section-title">Featured Products</h2>
+        <p class="section-subtitle">Handpicked items just for you</p>
+        <div class="products-grid">
+            <div class="product-card">
+                <div class="product-image">👕
+                    <span class="product-badge">-30%</span>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Fashion</div>
+                    <h3 class="product-name">Premium T-Shirt</h3>
+                    <div class="product-rating">⭐⭐⭐⭐⭐ (124)</div>
+                    <div class="product-price">
+                        <span class="price-current">$24.99</span>
+                        <span class="price-original">$34.99</span>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">⌚
+                    <span class="product-badge">-20%</span>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Electronics</div>
+                    <h3 class="product-name">Smart Watch</h3>
+                    <div class="product-rating">⭐⭐⭐⭐⭐ (89)</div>
+                    <div class="product-price">
+                        <span class="price-current">$199.99</span>
+                        <span class="price-original">$249.99</span>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">👟
+                    <span class="product-badge">-40%</span>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Fashion</div>
+                    <h3 class="product-name">Athletic Shoes</h3>
+                    <div class="product-rating">⭐⭐⭐⭐⭐ (156)</div>
+                    <div class="product-price">
+                        <span class="price-current">$59.99</span>
+                        <span class="price-original">$99.99</span>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">💻
+                    <span class="product-badge">New</span>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Electronics</div>
+                    <h3 class="product-name">Laptops</h3>
+                    <div class="product-rating">⭐⭐⭐⭐ (92)</div>
+                    <div class="product-price">
+                        <span class="price-current">$3049.99</span>
+                        <span class="price-original">$5599.99</span>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">🎒
+                    <span class="product-badge">-25%</span>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Fashion</div>
+                    <h3 class="product-name">Premium Backpack</h3>
+                    <div class="product-rating">⭐⭐⭐⭐⭐ (143)</div>
+                    <div class="product-price">
+                        <span class="price-current">$49.99</span>
+                        <span class="price-original">$64.99</span>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="product-image">🕶️
+                    <span class="product-badge">-35%</span>
+                </div>
+                <div class="product-info">
+                    <div class="product-category">Fashion</div>
+                    <h3 class="product-name">Designer Sunglasses</h3>
+                    <div class="product-rating">⭐⭐⭐⭐⭐ (178)</div>
+                    <div class="product-price">
+                        <span class="price-current">$79.99</span>
+                        <span class="price-original">$119.99</span>
+                    </div>
+                    <button class="add-to-cart">Add to Cart</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- DISCOUNTS SECTION -->
+    <section class="discounts" id="discounts">
+        <h2 class="section-title">Unbeatable Deals</h2>
+        <p class="section-subtitle">Limited time offers you can't miss</p>
+        <div class="discount-grid">
+            <div class="discount-banner">
+                <div class="discount-content">
+                    <div class="discount-percent">50%</div>
+                    <div class="discount-label">OFF</div>
+                    <div class="discount-description">On selected premium items</div>
+                    <button class="btn">Shop Deals</button>
+                </div>
+            </div>
+
+            <div class="discount-banner" style="background: linear-gradient(135deg, #00D4FF 0%, #6C3CE3 100%);">
+                <div class="discount-content">
+                    <div class="discount-percent">BUY 2</div>
+                    <div class="discount-label">Get 1 Free</div>
+                    <div class="discount-description">On fashion items only</div>
+                    <button class="btn" style="color: #00D4FF;">Shop Now</button>
+                </div>
+            </div>
+
+            <div class="discount-banner" style="background: linear-gradient(135deg, #FF6B9D 0%, #00D4FF 100%);">
+                <div class="discount-content">
+                    <div class="discount-percent">$20</div>
+                    <div class="discount-label">OFF</div>
+                    <div class="discount-description">Orders over $100 - Use code: SAVE20</div>
+                    <button class="btn">Redeem Code</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TESTIMONIALS SECTION -->
+    <section class="testimonials">
+        <h2 class="section-title">What Our Customers Say</h2>
+        <p class="section-subtitle">Real reviews from real customers</p>
+        <div class="testimonials-grid">
+            <div class="testimonial-card">
+                <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"Amazing quality products and super fast shipping! LuxeCart is my go-to store for everything."</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">JA</div>
+                    <div class="author-info">
+                        <h4>John Anderson</h4>
+                        <p>Verified Buyer</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"Excellent customer service! They helped me with a return within 24 hours. Highly recommended!"</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">SM</div>
+                    <div class="author-info">
+                        <h4>Sarah Miller</h4>
+                        <p>Verified Buyer</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="testimonial-card">
+                <div class="testimonial-rating">⭐⭐⭐⭐⭐</div>
+                <p class="testimonial-text">"Best deals online! I've saved so much money shopping at LuxeCart. Love the discounts!"</p>
+                <div class="testimonial-author">
+                    <div class="author-avatar">MB</div>
+                    <div class="author-info">
+                        <h4>Mike Brown</h4>
+                        <p>Verified Buyer</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section class="about">
+        <div class="about-content">
+            <div class="about-text">
+                <h2>About LuxeCart</h2>
+                <p>Welcome to LuxeCart, your ultimate destination for premium products and unbeatable deals. Since 2020, we've been committed to bringing you the finest quality items from around the world.</p>
+                <p>Our mission is to make premium shopping accessible to everyone. We carefully curate every product to ensure you get the best value for your money.</p>
+                <div class="about-stats">
+                    <div class="stat-item">
+                        <div class="stat-number">2.5M+</div>
+                        <div class="stat-label">Happy Customers</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">50K+</div>
+                        <div class="stat-label">Products</div>
+                    </div>
+                    <div class="stat-item">
+                        <div class="stat-number">195</div>
+                        <div class="stat-label">Countries</div>
+                    </div>
+                </div>
+            </div>
+            <div class="about-image">🌟</div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER SECTION -->
+    <section class="newsletter">
+        <h2>Subscribe to Our Newsletter</h2>
+        <p>Get exclusive deals and updates delivered straight to your inbox</p>
+        <form class="newsletter-form">
+            <input type="email" placeholder="Enter your email..." required>
+            <button type="submit">Subscribe</button>
+        </form>
+    </section>
+
+    <!-- CONTACT SECTION -->
+    <section class="contact" id="contact">
+        <h2 class="section-title">Get in Touch</h2>
+        <p class="section-subtitle">We'd love to hear from you</p>
+        <div class="contact-content">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon">📍</div>
+                    <div class="contact-details">
+                        <h3>Our Address</h3>
+                        <p>Prayagraj, Uttar pradesh<br>India</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">📞</div>
+                    <div class="contact-details">
+                        <h3>Phone Number</h3>
+                        <p>+91 0000000000<br>Available 24/7</p>
+                    </div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-icon">✉️</div>
+                    <div class="contact-details">
+                        <h3>Email Address</h3>
+                        <p>youshivani18@gmail.com</p>
+                    </div>
+                </div>
+            </div>
+
+            <form class="contact-form" onsubmit="handleSubmit(event)">
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" required>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Us</h4>
+                <ul>
+                    <li><a href="#">Our Story</a></li>
+                    <li><a href="#">Career</a></li>
+                    <li><a href="#">Press</a></li>
+                    <li><a href="#">Blog</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Customer Service</h4>
+                <ul>
+                    <li><a href="#">Contact Us</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">Shipping Info</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Policies</h4>
+                <ul>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Security</a></li>
+                    <li><a href="#">Cookie Policy</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#" class="social-link">f</a>
+                    <a href="#" class="social-link">t</a>
+                    <a href="#" class="social-link">in</a>
+                    <a href="#" class="social-link">ig</a>
+                </div>
+                <p style="margin-top: 1rem; color: #636E72;">Subscribe to our newsletter for exclusive deals!</p>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 LuxeCart. All rights reserved. | Designed by Shivani Dubey </p>
+        </div>
+    </footer>
+
+    <script src="script.js"> </script>
+</body>
+</html>
